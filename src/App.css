@@ -68,3 +68,16 @@
   background-color: forestgreen;
   color: gold;
 }
+
+.Seventhcomponent{
+  background-color: cyan;
+  color: darkslategray;
+  text-decoration: overline;
+  font-size: 50px;
+}
+
+.Eighthcomponent{
+  background-color: darkgray;
+  color: black;
+  text-align: end;
+}

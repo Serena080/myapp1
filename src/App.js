@@ -6,6 +6,9 @@ import Thirdcomponent from './components/Thirdcomponent';
 import Fourthcomponent from './components/Fourthcomponent';
 import Fifthcomponent from './components/Fifthcomponent';
 import Sixthcomponent from './components/Sixthcomponent';
+import Seventhcomponent from './components/Seventhcomponent';
+import Eighthcomponent from './components/Eighthcomponent';
+import Ninthcomponent from './components/Ninthcomponent';
 
 function App() {
   return (
@@ -25,6 +28,9 @@ function App() {
         <Fourthcomponent/>
         <Fifthcomponent/>
         <Sixthcomponent/>
+        <Seventhcomponent/>
+        <Eighthcomponent/>
+        <Ninthcomponent/>
     </div>
   );
 }
@@ -32,3 +38,5 @@ function App() {
 export default App;
 
 // jsx code
+
+// App.js is the route component
