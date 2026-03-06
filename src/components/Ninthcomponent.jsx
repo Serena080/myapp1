@@ -25,7 +25,7 @@ const Ninthcomponent = ()=> {
 export default Ninthcomponent;
 
 
-// Create a Sixthcomponent.jsx. Inside of it, have the useState with the initial value of weight being 50Kgs, have a button to update the weight to 55kgs when the button is clicked. Render the component on App.js.
+
 
 
 // Research on routing in Reactjs.

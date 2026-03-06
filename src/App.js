@@ -9,6 +9,7 @@ import Sixthcomponent from './components/Sixthcomponent';
 import Seventhcomponent from './components/Seventhcomponent';
 import Eighthcomponent from './components/Eighthcomponent';
 import Ninthcomponent from './components/Ninthcomponent';
+import Tenthcomponent from './components/Tenthcomponent';
 
 function App() {
   return (
@@ -31,6 +32,7 @@ function App() {
         <Seventhcomponent/>
         <Eighthcomponent/>
         <Ninthcomponent/>
+        <Tenthcomponent/>
     </div>
   );
 }
