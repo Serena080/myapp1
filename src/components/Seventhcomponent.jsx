@@ -1,8 +1,12 @@
+
+
+// OBJECT BINDING
+
 const Seventhcomponent = ()=>{
 
      // Variables enables us to create dynamic websites. - The content of the websites will be changing dynamically/ automatically overtime.
 
-     // Below we declare some varibles. Note: variables are usually declared just before the return statement in Reactjs.
+     // Below we declare some variables. Note: variables are usually declared just before the return statement in Reactjs.
 
      let name = "Aisha"
      let age = 23;

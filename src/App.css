@@ -88,3 +88,34 @@
   color: darkgreen;
   font-size: 30px;
 }
+
+
+
+.Notfound {
+  font-size: 50px;
+  color: crimson;
+  font-weight: 900;
+  background-color: black;
+}
+
+nav{
+  background-color: cadetblue;
+  padding: 20px ;
+}
+
+.navlinks{
+
+  margin: 30px;
+  font-size: 15px;
+  text-decoration: none;
+  padding: 5px;
+  color: midnightblue;
+  font-weight: 500;
+}
+
+.navlinks:hover{
+  background-color: aquamarine;
+  color: darkslateblue;
+  font-size: 25px;
+  border-radius: 10px;
+}
